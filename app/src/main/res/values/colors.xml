@@ -7,4 +7,7 @@
     <color name="teal_700">#FF018786</color>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+    <color name="purple_task_6">#8C00FF</color>
+    <color name="primary_color_task_8">#5156A0</color>
+    <color name="text_color_task_8">#3E4178</color>
 </resources>

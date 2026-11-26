@@ -4,4 +4,27 @@
     <string name="task_3_text">Jetpack Compose — это современный набор инструментов для создания пользовательского интерфейса (UI) на Android, разработанный Google</string>
     <string name="task_4_button_text">Нажми на меня</string>
     <string name="task_5_initials_text">Гусев Сергей Алексеевич</string>
+    <string name="task_7_name_text_field">Имя</string>
+    <string name="task_7_surname_text_field">Фамилия</string>
+    <string name="task_7_second_name_text_field">Отчество</string>
+    <string name="task_7_mobile_phone_text_field">Мобильный телефон</string>
+    <string name="task_7_address_text_field">Адрес</string>
+
+    <!-- Test humans info -->
+    <string name="task_7_human_1_name">Евгений</string>
+    <string name="task_7_human_1_surname">Андреевич</string>
+    <string name="task_7_human_1_second_name">Лукашин</string>
+    <string name="task_7_human_1_phone_number">+7 495 495 95 95</string>
+    <string name="task_7_human_1_address">г. Москва, 3-я улица Строителей, д. 25, кв. 12</string>
+
+    <string name="task_7_human_2_name">Василий</string>
+    <string name="task_7_human_2_surname">Егорович</string>
+    <string name="task_7_human_2_second_name">Кузякин</string>
+    <string name="task_7_human_2_address">Ивановская область, дер. Крутово, д. 4</string>
+
+    <string name="task_7_human_3_name">Людмила</string>
+    <string name="task_7_human_3_surname">Прокофьевна</string>
+    <string name="task_7_human_3_second_name">Калугина</string>
+    <string name="task_7_human_3_phone_number">+7 495 788 78 78</string>
+    <string name="task_7_human_3_address">Москва, Большая Никитская, д. 43, кв. 290</string>
 </resources>
